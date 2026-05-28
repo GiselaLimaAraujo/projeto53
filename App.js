@@ -25,8 +25,8 @@ const auth = getAuth(firebase);
 
 // ─── CLOUDINARY ──────────────────────────────────────────────────────────────
 const CLOUDINARY = {
-  cloud:  'dgpfajxgl',
-  preset: 'att7prog_upload',
+  cloud:  'dskn4mw4j',
+  preset: 'aula08',
   get url() { return `https://api.cloudinary.com/v1_1/${this.cloud}/image/upload`; }
 };
 
